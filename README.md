@@ -142,5 +142,8 @@ Function Calling 的工作流程：
 - Kimi API Key 以 `sk-kimi-` 开头，通过 OpenAI SDK + `base_url` 配置使用
 - 高德地图 API Key 为可选项，不影响核心功能
 - 建议使用 `moonshot-v1-32k` 模型，支持 32k 上下文窗口
-- <img width="2559" height="1368" alt="b914443292118474fb0c5bf711b3a233" src="https://github.com/user-attachments/assets/3dc34478-45ed-4367-b006-18e395eeb861" />
+
+ 
+ 效果图展示
+ <img width="2559" height="1368" alt="b914443292118474fb0c5bf711b3a233" src="https://github.com/user-attachments/assets/3dc34478-45ed-4367-b006-18e395eeb861" />
 
